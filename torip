@@ -1,0 +1,6 @@
+#!/bin/bash
+
+echo -e 'AUTHENTICATE ""\r\nsignal NEWNYM\r\nQUIT' | nc 127.0.0.1 9151
+sleep 3
+IP=$(curl --socks5 127.0.0.1:9150 https://check.torproject.org |& grep -Po "(?<=strong>)[\d\.]+(?=</strong)")
+curl https://ipinfo.io/$IP/json
