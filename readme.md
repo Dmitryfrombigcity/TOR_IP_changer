@@ -2,7 +2,7 @@
 >The default SOCKS proxy port for Tor is 9050 for the standalone Tor service, and 9150 for the Tor Browser bundle. 
 > Both listen on 127.0.0.1 (localhost) by default.
 
-У меня исторически стоял browser, поэтому сервис не ставил, и в данном скрипте учитывал его. 
+У меня исторически стоял browser, и поэтому в данном скрипте учитывал его. 
 Однако ничто не мешает использовать сервис по аналогии.
 
 Мне понравился [Zen Browser](https://zen-browser.app/), который позволяет запускать одновременно копии браузера
